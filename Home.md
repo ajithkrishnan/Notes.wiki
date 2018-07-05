@@ -24,4 +24,4 @@ https://github.com/ajithkrishnan/Notes/wiki/Software-Stacks
 
 ### Cheat sheets
 
-https://beegit.com/markdown-cheat-sheet
+https://www.markdownguide.org/cheat-sheet/
