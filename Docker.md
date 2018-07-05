@@ -14,9 +14,9 @@ The process running inside a container only have access to the bare bones Linux 
 
 Since docker uses the physical resources of the local system and since ROS is a distributed system, we can use the visualize data on the local system with inputs from the docker container. To visualize, simple change the $ROS_MASTER_URI and $GAZEBO_MASTER_URI addresses of the local system to the the addresses in the docker container. (use ifconfig to get the IP addresses; port nos. are standard for the ROS (11311) and Gazebo (11346)).
 
-![Figure 1.1](https://github.com/ajithkrishnan/Machine-Learning/blob/master/media/Docker/docker1.png)
+![Figure 1.1](https://github.com/ajithkrishnan/Notes/blob/master/media/Docker/docker1.png)
 
-![Figure 1.2](https://github.com/ajithkrishnan/Machine-Learning/blob/master/media/Docker/docker2.png)
+![Figure 1.2](https://github.com/ajithkrishnan/Notes/blob/master/media/Docker/docker2.png)
 
 Launch **gzserver** on the docker container terminal and launch **gzclient --verbose** in the local terminal. Make sure to set the same GAZEBO_MASTER_URI on both the terminals (docker container and localhost).
 
