@@ -10,7 +10,7 @@ $ !!
 ``` 
 > Repeat the last command
 ```bash
-!$ 
+$ !$ 
 ```
 > Repeat the arguments to the last command
 
@@ -18,7 +18,9 @@ $ !!
 
 ## Changing Your Password
 
-> **passwd [user]**
+```sh
+$ passwd <user>
+```
 
 # Ch 10 : Processes
 
@@ -50,7 +52,7 @@ $ xlogo &
 ```
 > Pushes the process to the background.
 
-![xlogo](./media/Linux-1.png)
+![xlogo](https://github.com/ajithkrishnan/Notes/tree/master/media/Linux/Linux-1.png)
 
 The output means a job 1 (this is called a jobspec) has been started with PID 29525.
 ```bash
