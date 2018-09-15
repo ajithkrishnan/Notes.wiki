@@ -4,6 +4,9 @@
 
 https://github.com/ajithkrishnan/Notes/wiki/Linux
 
+# The Linux Command Line
+https://github.com/ajithkrishnan/Notes/wiki/The-Linux-Command-Line---William-Shotts
+
 ## Docker
 
 https://github.com/ajithkrishnan/Notes/wiki/Docker
